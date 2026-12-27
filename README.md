@@ -10,7 +10,7 @@ C# ile yazılmış bir konsol uygulamasıdır. Öğrencilerin vize ve final notl
 | Üye | Ad Soyad | GitHub | Sorumlu olduğu dosyalar |
 |---|---|---|---|
 | 1. Üye (depo sahibi) | Elzem Altıokka | [@Elzemaltiokka](https://github.com/Elzemaltiokka) | `Program.cs`, `NotIslemleri.cs`, `Listeleme.cs` |
-| 2. Üye | [Caner Solak] | [@Canersolak10](https://github.com/Canersolak10) | `Arama.cs`, `Siralama.cs`, `Istatistik.cs` |
+| 2. Üye | Caner Solak | [@Canersolak10](https://github.com/Canersolak10) | `Arama.cs`, `Siralama.cs`, `Istatistik.cs` |
 
 ## Özellikler
 
